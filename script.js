@@ -4,7 +4,7 @@
 
   const CONFIG = {
     // Replace with your own portrait at assets/profile.jpg.
-    profileImage: 'assets/profile.jpg',
+    profileImage: 'profile.jpg',
     // Use only verified numbers; set these to your real totals.
     stats: { projects: 0, experiments: 0, technologies: 0 },
     roles: ['CREATIVE DEVELOPER.', 'DIGITAL CREATOR.', 'WEB DESIGNER.', 'DIGITAL INNOVATOR.'],
