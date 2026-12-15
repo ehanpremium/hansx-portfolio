@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#F5F2E9">
+  <meta name="description" content="HANSX — Pengembang Web dan Kreator Digital. Membangun pengalaman digital yang berani, interaktif, dan berkesan.">
+  <meta property="og:title" content="HANSX — Portofolio Kreatif">
+  <meta property="og:description" content="Pengembang Web × Kreator Digital">
+  <title>HANSX® — Portofolio Kreatif</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=DM+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Lewati ke konten</a>
+  <div class="scroll-progress" aria-hidden="true"><span id="progressBar"></span></div>
+
+  <div class="preloader" id="preloader" aria-label="Memuat situs">
+    <div class="loader-mark"><span>H</span><span>X</span><i>®</i></div>
+    <p class="mono">MENYIAPKAN RUANG KREATIF<span class="loader-dots">...</span></p>
+    <div class="loader-track"><span id="loaderProgress"></span></div>
+    <strong id="loaderPercent">00%</strong>
+  </div>
+
+  <div class="cursor-dot" aria-hidden="true"></div>
+  <div class="cursor-ring" aria-hidden="true"><span>LIHAT</span></div>
+
+  <header class="site-header">
+    <nav class="nav-shell wrap" aria-label="Navigasi utama">
+      <a class="brand magnetic" href="#home" aria-label="Beranda HANSX">
+        <span class="brand-symbol"><b>H</b><i>X</i></span><span class="brand-word">HANSX<span>®</span></span>
+      </a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Buka menu navigasi" aria-expanded="false">
+        <span></span><span></span>
+      </button>
+      <div class="nav-links" id="navLinks">
+        <a class="nav-link magnetic" href="#home">BERANDA</a>
+        <a class="nav-link magnetic" href="#about">TENTANG</a>
+        <a class="nav-link magnetic" href="#skills">KEAHLIAN</a>
+        <a class="nav-link magnetic" href="#projects">PROYEK</a>
+        <a class="nav-link magnetic" href="#contact">KONTAK</a>
+        <span class="availability"><i></i> TERBUKA UNTUK KOLABORASI</span>
+        <a class="nav-cta magnetic" href="#contact">AYO NGOBROL <span>↗</span></a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero section-pad" id="home">
+      <div class="hero-grid wrap">
+        <div class="hero-copy">
+          <div class="eyebrow"><span class="eyebrow-star">✳</span> PORTOFOLIO PRIBADI / PENGEMBANG KREATIF</div>
+          <p class="hero-kicker mono">PENGEMBANG WEB · KREATOR DIGITAL</p>
+          <h1>HAI, AKU<br><span class="hero-name">HANSX<span class="hero-period">.</span></span></h1>
+          <div class="hero-role-row">
+            <span class="role-label mono">AKU SEORANG</span>
+            <div class="flap-window" aria-live="polite" aria-label="Pengembang kreatif">
+              <span id="flapText">PENGEMBANG KREATIF.</span>
+            </div>
+          </div>
+          <p class="hero-description">Aku mengubah ide menjadi <mark>pengalaman digital</mark>. Aku membuat karya web yang menarik, interaktif, dan berkesan.</p>
+          <div class="hero-actions">
+            <a class="button button-black magnetic" href="#projects">LIHAT KARYAKU <span>↘</span></a>
+            <a class="button button-outline magnetic" href="#contact">HUBUNGI AKU <span>↗</span></a>
+          </div>
+          <div class="hero-meta mono"><span>GULIR UNTUK MENJELAJAH</span><span class="scroll-line"></span><span>01 / 05</span></div>
+        </div>
+        <div class="hero-art">
+          <div class="art-backdrop"></div>
+          <div class="art-sticker sticker-top">TANPA<br>BATAS! <span>↗</span></div>
+          <div class="portrait-frame">
+            <div class="portrait-topline"><span>HANSX / KREATIF UNIT</span><span>SEJAK 20XX</span></div>
+            <canvas id="particleCanvas" aria-label="Potret partikel interaktif HANSX"></canvas>
+            <div class="portrait-bottom"><span>GAMBAR 001 — SOSOK DIGITAL</span><span class="portrait-cross">✳</span></div>
+          </div>
+          <div class="art-sticker sticker-side">BERPIKIR<br>DI LUAR<br>KEBIASAAN.</div>
+          <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+          <span class="hero-spark spark-one">✳</span><span class="hero-spark spark-two">✦</span>
+          <div class="art-caption mono">KREATIVITAS ITU<br>FITUR, BUKAN BUG.</div>
+        </div>
+      </div>
+      <div class="hero-bottom wrap"><span>DESAIN PENUH KARAKTER</span><span>KODE DENGAN TUJUAN</span><span>✳</span><span>DIBUAT UNTUK BERBEDA</span></div>
+    </section>
+
+    <section class="ticker" aria-label="Yang aku kerjakan">
+      <div class="ticker-track"><span>IDE MENJADI INTERAKSI ✳ DIGITAL PENUH KARAKTER ✳ KODE ADALAH ALAT KREATIF ✳</span><span>IDE MENJADI INTERAKSI ✳ DIGITAL PENUH KARAKTER ✳ KODE ADALAH ALAT KREATIF ✳</span></div>
+    </section>
+
+    <section class="about section-pad" id="about">
+      <div class="wrap">
+        <div class="section-heading">
+          <p class="section-index mono">01 — SOSOK DI BALIK LAYAR</p>
+          <h2>TENTANG<br><span class="outline-text">ME.</span></h2>
+          <span class="heading-sticker">SENANG<br>BERKENALAN! ✳</span>
+        </div>
+        <div class="about-layout">
+          <div class="about-photo-card">
+            <div class="about-photo-inner">
+              <canvas id="aboutCanvas" aria-label="Potret partikel HANSX"></canvas>
+              <span class="photo-label mono">HANSX / 001</span>
+            </div>
+            <div class="photo-stamp">ENERGI<br>KREATIF</div>
+          </div>
+          <div class="about-content">
+            <p class="about-lead">Hai! Aku HANSX, penggemar dunia digital yang suka menjelajahi teknologi, pengembangan web, dan desain kreatif.</p>
+            <p>Aku suka mengubah ide menjadi pengalaman digital yang unik melalui kode dan kreativitas. Menurutku, situs web bukan cuma harus berfungsi, tetapi juga harus meninggalkan kesan.</p>
+            <div class="about-tags"><span>✳ SELALU INGIN TAHU</span><span>↗ BANGUN &amp; JELAJAHI</span><span>∞ TERUS BELAJAR</span></div>
+            <div class="stats-grid">
+              <div class="stat-card yellow"><strong data-count="0">00</strong><span>PROYEK KREATIF</span></div>
+              <div class="stat-card pink"><strong data-count="0">00</strong><span>EKSPERIMEN DIGITAL</span></div>
+              <div class="stat-card lime"><strong data-count="0">00</strong><span>TEKNOLOGI DIPELAJARI</span></div>
+            </div>
+            <p class="stats-note mono">* UBAH ANGKA DI script.js SAAT SUDAH ADA DATA YANG BENAR.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="universe section-pad" id="universe">
+      <div class="wrap">
+        <div class="section-heading light-heading">
+          <p class="section-index mono">02 — SEDIKIT DARI SEGALANYA</p>
+          <h2>JELAJAHI<br><span class="outline-text">DUNIA DIGITAL.</span></h2>
+          <p class="section-intro">Ruang kreatif yang dibangun dari kode, rasa ingin tahu, dan ide-ide berani.</p>
+        </div>
+        <div class="universe-stage" id="universeStage">
+          <svg class="connector-svg" viewBox="0 0 1000 600" preserveAspectRatio="none" aria-hidden="true">
+            <path d="M500 300 L180 110 M500 300 L820 100 M500 300 L140 430 M500 300 L850 440 M500 300 L500 70 M500 300 L500 535" />
+          </svg>
+          <div class="universe-core explode-item" data-depth="0"><div class="core-logo">H<span>X</span></div><small>INTI KREATIF</small></div>
+          <div class="universe-chip chip-html explode-item" data-depth="1"><b>5</b><span>HTML</span></div>
+          <div class="universe-chip chip-css explode-item" data-depth="2"><b>✳</b><span>CSS</span></div>
+          <div class="universe-chip chip-js explode-item" data-depth="3"><b>JS</b><span>JAVASCRIPT</span></div>
+          <div class="universe-card ui-card explode-item" data-depth="2"><span class="mono">01 / BERPIKIR</span><b>UI / UX<br>DESAIN</b><i>↗</i></div>
+          <div class="universe-card code-card explode-item" data-depth="1"><span class="mono">02 / MAKE</span><b>KREATIF<br>PEMROGRAMAN</b><i>{ }</i></div>
+          <div class="universe-orb orb-pink explode-item" data-depth="4">✳</div>
+          <div class="universe-orb orb-blue explode-item" data-depth="3">✦</div>
+          <div class="universe-orb orb-yellow explode-item" data-depth="2"></div>
+          <div class="universe-note note-a mono">KREATIVITAS<br>BERGERAK ↗</div>
+          <div class="universe-note note-b mono">DIBUAT BERBEDA.<br>DIBUAT DENGAN TUJUAN.</div>
+        </div>
+        <div class="universe-foot mono"><span>TAMPILAN TERURAI / OBJEK INTERAKTIF</span><span>GERAKKAN KURSOR UNTUK MENJELAJAH ↗</span></div>
+      </div>
+    </section>
+
+    <section class="skills section-pad" id="skills">
+      <div class="wrap">
+        <div class="section-heading">
+          <p class="section-index mono">03 — PERALATAN KREATIF</p>
+          <h2>TEKNOLOGI<br><span class="outline-text">YANG KUGUNAKAN.</span></h2>
+        </div>
+        <div class="skills-grid">
+          <article class="skill-card skill-yellow magnetic"><div class="skill-top"><span class="skill-icon">5</span><span class="mono">01 / STRUKTUR</span></div><h3>HTML5</h3><p>Membangun struktur web yang rapi dan mudah diakses.</p><span class="skill-arrow">↗</span></article>
+          <article class="skill-card skill-pink magnetic"><div class="skill-top"><span class="skill-icon">✳</span><span class="mono">02 / TAMPILAN</span></div><h3>CSS3</h3><p>Mengubah tata letak menjadi tampilan dan gerakan yang menarik.</p><span class="skill-arrow">↗</span></article>
+          <article class="skill-card skill-lime magnetic"><div class="skill-top"><span class="skill-icon">JS</span><span class="mono">03 / LOGIKA</span></div><h3>JAVASCRIPT</h3><p>Membuat interaksi yang berguna dan pengalaman web yang menyenangkan.</p><span class="skill-arrow">↗</span></article>
+          <article class="skill-card skill-blue magnetic"><div class="skill-top"><span class="skill-icon">▦</span><span class="mono">04 / ADAPTIF</span></div><h3>WEB ADAPTIF</h3><p>Tampilan yang nyaman di setiap ukuran layar dan perangkat.</p><span class="skill-arrow">↗</span></article>
+          <article class="skill-card skill-white magnetic"><div class="skill-top"><span class="skill-icon">◈</span><span class="mono">05 / PENGALAMAN</span></div><h3>UI / UX DESAIN</h3><p>Merancang alur yang jelas, berkarakter, dan tepat guna.</p><span class="skill-arrow">↗</span></article>
+          <article class="skill-card skill-orange magnetic"><div class="skill-top"><span class="skill-icon">⌘</span><span class="mono">06 / EKSPERIMEN</span></div><h3>KREATIF PEMROGRAMAN</h3><p>Bereksperimen dengan visual, kanvas, animasi, dan interaksi.</p><span class="skill-arrow">↗</span></article>
+          <article class="skill-card skill-lavender magnetic"><div class="skill-top"><span class="skill-icon">◉</span><span class="mono">07 / ANIMASI</span></div><h3>ANIMASI</h3><p>Menambahkan gerakan dan respons tanpa mengganggu pengguna.</p><span class="skill-arrow">↗</span></article>
+          <article class="skill-card skill-gray magnetic"><div class="skill-top"><span class="skill-icon">⌁</span><span class="mono">08 / PEMBUATAN</span></div><h3>PENGEMBANGAN WEB</h3><p>Menggabungkan desain dan teknologi langsung di peramban.</p><span class="skill-arrow">↗</span></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="projects section-pad" id="projects">
+      <div class="wrap">
+        <div class="section-heading">
+          <p class="section-index mono">04 — BEBERAPA KARYA YANG KUBUAT</p>
+          <h2>PILIHAN<br><span class="outline-text">KARYA.</span></h2>
+          <span class="heading-sticker project-sticker">KURANGI BICARA.<br>PERBANYAK KARYA.</span>
+        </div>
+        <div class="projects-grid">
+          <article class="project-card project-feature magnetic">
+            <a class="project-image project-hansx" href="https://hansxstore.vercel.app/" target="_blank" rel="noopener noreferrer" aria-label="Kunjungi situs pribadi HANSX">
+              <div class="browser-bar"><i></i><i></i><i></i><span>hansxstore.vercel.app</span></div>
+              <div class="mock-site"><div class="mock-brand">HANSX<span>®</span></div><div class="mock-head">DIGITAL<br><em>RUANG BERMAIN.</em></div><div class="mock-orbit">↗</div><div class="mock-foot">SITUS PRIBADI / UNGGULAN</div></div>
+              <span class="project-view">KUNJUNGI ↗</span>
+            </a>
+            <div class="project-info"><div><span class="project-category mono">SITUS PRIBADI / UNGGULAN</span><h3>SITUS PRIBADI HANSX</h3><p>Situs pribadi sebagai ruang digital HANSX.</p></div><div class="project-links"><a href="https://hansxstore.vercel.app/" target="_blank" rel="noopener noreferrer">KUNJUNGI SITUS ↗</a></div></div>
+          </article>
+          <article class="project-card magnetic">
+            <div class="project-image project-placeholder pink-art"><span class="placeholder-word">PROYEK<br>BERIKUTNYA<br>KAMU.</span><span class="placeholder-mark">✳</span><span class="project-view">UBAH INI</span></div>
+            <div class="project-info"><div><span class="project-category mono">TAMBAHKAN PROYEK</span><h3>JUDUL PROYEK</h3><p>Ganti kartu ini dengan proyek asli, detail, dan gambar pratinjaunya.</p></div><div class="project-links"><span>TAHUN —</span></div></div>
+          </article>
+          <article class="project-card magnetic">
+            <div class="project-image project-placeholder blue-art"><span class="blue-window"><b>01</b><i>KREATIF<br>EKSPERIMEN</i><span>•••</span></span><span class="project-view">UBAH INI</span></div>
+            <div class="project-info"><div><span class="project-category mono">TAMBAHKAN PROYEK</span><h3>JUDUL PROYEK</h3><p>Tampilkan hanya karya yang benar-benar kamu buat. Tambahkan tautan demo dan sumber jika tersedia.</p></div><div class="project-links"><span>TAHUN —</span></div></div>
+          </article>
+        </div>
+        <p class="projects-note mono">KARTU PROYEK INI MASIH CONTOH — TIDAK ADA KARYA ATAU PENGALAMAN YANG DIKLAIM TANPA BUKTI.</p>
+      </div>
+    </section>
+
+    <section class="contact section-pad" id="contact">
+      <div class="wrap">
+        <div class="contact-head">
+          <p class="section-index mono">05 — IDEMU, LANGKAH KREATIF BERIKUTNYA</p>
+          <h2>KONTAK<br><span>ME.</span></h2>
+          <p>Punya ide, ingin berkolaborasi, atau proyek menarik? Mari wujudkan jadi sesuatu yang istimewa!</p>
+          <div class="contact-sticker">YUK<br>TERHUBUNG! ↗</div>
+        </div>
+        <div class="contact-grid">
+          <a class="contact-card contact-wa magnetic" href="https://wa.me/6283854160449" target="_blank" rel="noopener noreferrer"><span class="contact-icon">◉</span><span class="mono">01 / SAPA AKU</span><h3>WHATSAPP</h3><p>+62 838-5416-0449</p><b>KIRIM PESAN <i>↗</i></b></a>
+          <a class="contact-card contact-web magnetic" href="https://hansxstore.vercel.app/" target="_blank" rel="noopener noreferrer"><span class="contact-icon">⌘</span><span class="mono">02 / JELAJAHI LEBIH</span><h3>SITUS<br>PRIBADI</h3><p>hansxstore.vercel.app</p><b>KUNJUNGI SITUS <i>↗</i></b></a>
+          <a class="contact-card contact-channel magnetic" href="https://whatsapp.com/channel/0029VbDp8MHHQbS6cZ1il62M" target="_blank" rel="noopener noreferrer"><span class="contact-icon">✳</span><span class="mono">03 / IKUTI KABAR TERBARU</span><h3>SALURAN<br>WHATSAPP</h3><p>Kabar, ide, dan lainnya.</p><b>GABUNG SALURAN <i>↗</i></b></a>
+        </div>
+        <div class="contact-bottom"><span class="mono">TERBUKA UNTUK KOLABORASI.</span><span class="contact-arrow">↙</span><span class="mono">HAL BAIK DIMULAI DARI SAPAAN.</span></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap">
+      <div class="footer-top">
+        <a class="brand footer-brand" href="#home"><span class="brand-symbol"><b>H</b><i>X</i></span><span class="brand-word">HANSX<span>®</span></span></a>
+        <p>DIBUAT DENGAN KODE,<br>KREATIVITAS &amp; SEDIKIT KEUNIKAN.</p>
+        <a class="back-top magnetic" href="#home" aria-label="Kembali ke atas">↑</a>
+      </div>
+      <div class="footer-links"><a href="#home">BERANDA</a><a href="#about">TENTANG</a><a href="#skills">KEAHLIAN</a><a href="#projects">PROYEK</a><a href="#contact">KONTAK</a><a href="https://wa.me/6283854160449" target="_blank" rel="noopener noreferrer">WHATSAPP ↗</a><a href="https://whatsapp.com/channel/0029VbDp8MHHQbS6cZ1il62M" target="_blank" rel="noopener noreferrer">SALURAN ↗</a></div>
+      <div class="footer-bottom mono"><span>© <span id="year"></span> HANSX. HAK CIPTA DILINDUNGI.</span><span>DIBUAT DI BUMI ✳</span><span>INDONESIA / INTERNET</span></div>
+    </div>
+  </footer>
+
+  <div class="utility-controls">
+    <button class="utility-button theme-toggle magnetic" id="themeToggle" aria-label="Ubah mode gelap" title="Ubah mode gelap"><span id="themeIcon">◐</span></button>
+    <button class="utility-button sound-toggle magnetic" id="soundToggle" aria-label="Nyalakan atau matikan suara" title="Efek suara (mati secara bawaan)">♪<small>OFF</small></button>
+  </div>
+  <a class="floating-whatsapp magnetic" href="https://wa.me/6283854160449" target="_blank" rel="noopener noreferrer" aria-label="Hubungi HANSX lewat WhatsApp"><span>◉</span></a>
+  <button class="back-top-mobile magnetic" id="backTop" aria-label="Kembali ke atas">↑</button>
+  <div class="egg-toast" id="eggToast" role="status">KAMU MENEMUKAN MODE RAHASIA ✳</div>
+
+  <script src="script.js"></script>
+</body>
+</html>

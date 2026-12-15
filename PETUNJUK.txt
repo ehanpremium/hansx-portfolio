@@ -1,0 +1,24 @@
+HANSX — PORTOFOLIO KREATIF (VERSI INDONESIA)
+
+ISI PAKET:
+- index.html  : struktur dan seluruh bagian halaman
+- style.css   : tampilan editorial terang, responsif, dan mode gelap
+- script.js   : interaksi dan empat efek utama
+
+PENTING UNTUK FOTO PROFIL:
+Simpan file profile.jpg yang sudah ada di repository GitHub pada folder utama,
+sejajar dengan index.html, style.css, dan script.js. Jangan hapus atau pindahkan.
+
+CARA PEMASANGAN:
+1. Ekstrak ZIP.
+2. Unggah/ganti index.html, style.css, dan script.js di folder utama repository.
+3. Pertahankan profile.jpg.
+4. Commit changes. Vercel akan membangun ulang situs secara otomatis.
+
+EFEK YANG DIPERTAHANKAN:
+1. Exploded View — elemen menyebar dan merapat kembali, dengan parallax.
+2. Particle Portrait — foto profile.jpg diolah menjadi partikel interaktif.
+3. Magnetic — tombol/kartu mengikuti gerakan pointer pada perangkat yang mendukung.
+4. Split-Flap Headline — judul profesi berganti dengan animasi karakter.
+
+Teknologi: HTML, CSS, JavaScript murni. Tidak memerlukan framework atau build command.
